@@ -1,9 +1,7 @@
 <h1 align="center">Hello, my name is Dean-Silviu Mitco</h1>
-<h3 align="center">I'm a Backend Engineer</h3>
+<h3 align="center">Software Engineer | Cyber & Application security | Microsoft Infrastructure</h3>
 
 <p align="left"> <img src="https://komarev.com/ghpvc/?username=deanmitco&label=Profile%20views&color=0e75b6&style=flat" alt="deanmitco" /> </p>
-
-- I’m currently working on **building my company Diovis**
 
 - I’m looking to collaborate on **any projects and i am happy to assist**
 
